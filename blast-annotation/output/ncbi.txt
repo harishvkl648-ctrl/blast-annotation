@@ -1,0 +1,2057 @@
+RID: J2FXA4YD016	
+Job Title:Human insulinP01308 vs Swiss - Prot				
+Program: BLASTP 
+Database: swissprot Non-redundant UniProtKB/SwissProt sequences
+Query #1:  Query ID: lcl|Query_10080545 Length: 110
+
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Homo sapiens    human           9606       223    223   100%  2e-76 100.00 110        P01308.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Pongo pygmaeus  Bornean oran... 9600       222    222   100%  8e-76 99.09  110        Q8HXV2.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Pan troglodytes chimpanzee      9598       221    221   100%  1e-75 98.18  110        P30410.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Macaca fasci... crab-eating ... 9541       219    219   100%  1e-74 98.18  110        P30406.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Chlorocebus ... grivet monkey   9534       218    218   100%  4e-74 97.27  110        P30407.1         
+RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B...   Rattus norve... Norway rat      10116      172    172   100%  3e-56 82.73  110        P01323.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Cricetulus l... long-tailed ... 10030      172    172   100%  4e-56 82.73  110        P01313.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Aotus trivir... douroucouli     9505       171    171   100%  1e-55 85.45  108        P67972.1         
+RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B...   Rattus norve... Norway rat      10116      171    171   100%  1e-55 82.73  110        P01322.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Canis lupus ... dog             9615       170    170   100%  3e-55 88.18  110        P01321.1         
+RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B...   Mus musculus    house mouse     10090      169    169   100%  5e-55 81.82  110        P01326.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Psammomys ob... fat sand rat    48139      165    165   100%  2e-53 80.91  110        Q62587.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Felis catus     domestic cat    9685       163    163   100%  1e-52 80.91  110        P06306.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Ictidomys tr... thirteen-lin... 43179      161    161   100%  1e-51 89.09  110        Q91XI3.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Oryctolagus ... rabbit          9986       154    154   83%   5e-49 90.11  110        P01311.2         
+RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B...   Mus musculus    house mouse     10090      154    154   100%  5e-49 78.18  108        P01325.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Rodentia sp.    NA              69158      142    142   85%   2e-44 79.79  108        P21563.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Chinchilla c... short-tailed... 10152      133    133   78%   4e-41 74.42  86         P01327.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Sus scrofa      pig             9823       131    131   100%  6e-40 85.45  108        P01315.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Gallus gallus   chicken         9031       129    129   100%  3e-39 63.64  107        P67970.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Cavia porcellus domestic gui... 10141      127    127   100%  2e-38 69.09  110        P01329.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Octodon degus   degu            10160      123    123   100%  1e-36 65.45  109        P17715.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Equus caballus  horse           9796       121    121   78%   2e-36 84.88  86         P01310.1         
+RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B...   Xenopus laevis  African claw... 8355       120    120   100%  9e-36 56.64  106        P12707.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Bos taurus      domestic cattle 9913       120    120   100%  1e-35 76.36  105        P01317.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Ovis aries      sheep           9940       119    119   100%  3e-35 75.45  105        P01318.2         
+RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B...   Xenopus laevis  African claw... 8355       119    119   100%  5e-35 56.64  106        P12706.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Selasphorus ... rufous hummi... 29060      110    110   85%   1e-31 62.50  103        P51463.1         
+RecName: Full=Insulin, isoform 2; AltName: Full=INS-IGF2...       Homo sapiens    human           9606       112    112   56%   2e-31 100.00 200        F8WCM5.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Anas platyrh... mallard         8839       95.9   95.9  76%   3e-26 61.18  81         P01333.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Pantodon buc... freshwater b... 8276       96.7   96.7  100%  4e-26 48.65  110        Q98TA8.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Balaenoptera... Fin whale       9770       90.9   90.9  78%   1e-24 58.14  51         P67973.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Acomys cahir... Egyptian spi... 10068      89.7   89.7  78%   3e-24 55.81  51         P01324.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Oreochromis ... Nile tilapia    8128       91.7   91.7  99%   3e-24 44.74  113        P81025.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Elephas maximus Asiatic elep... 9783       89.7   89.7  78%   4e-24 56.98  51         P01316.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Lophius amer... American ang... 8073       90.5   90.5  99%   1e-23 43.44  116        P69045.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Verasper moseri barfin flounder 98923      90.1   90.1  99%   1e-23 42.98  115        Q9W7R2.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Balaenoptera... sei whale       9768       87.0   87.0  78%   4e-23 55.81  51         P01314.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Camelus drom... Arabian camel   9838       86.7   86.7  78%   5e-23 54.65  51         P01320.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Capra hircus    goat            9925       85.9   85.9  78%   1e-22 54.65  51         P01319.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Saimiri sciu... common squir... 9521       85.1   85.1  78%   2e-22 53.49  51         P67971.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Cyprinus carpio common carp     7962       86.3   86.3  100%  4e-22 43.09  108        P01335.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Didelphis vi... North Americ... 9267       84.3   84.3  77%   5e-22 55.29  51         P18109.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Oncorhynchus... chum salmon     8018       84.0   84.0  85%   2e-21 50.54  105        P04667.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Cairina mosc... Muscovy duck    8855       80.5   80.5  76%   1e-20 53.57  51         P68243.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Meleagris ga... turkey          9103       80.1   80.1  76%   2e-20 52.38  51         P67968.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Callorhinchu... elephant shark  7868       80.5   80.5  76%   5e-20 52.87  89         P13190.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Acipenser gu... Russian stur... 7902       79.3   79.3  76%   6e-20 53.57  52         P81423.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Hystrix cris... crested porc... 10137      79.0   79.0  78%   6e-20 50.00  51         P01328.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Danio rerio     zebrafish       7955       79.7   79.7  75%   1e-19 48.89  108        O73727.1         
+RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B...   Huso dauricus   NA              55293      78.2   78.2  76%   2e-19 52.38  52         C0HJI8.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Ornithorhync... platypus        9258       75.1   75.1  78%   2e-18 46.51  51         Q9TQY7.2         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Myxine gluti... Atlantic hag... 7769       77.0   77.0  95%   2e-18 41.12  115        P01342.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Alligator mi... American all... 8496       75.1   75.1  76%   2e-18 50.00  51         P12703.2         
+RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B...   Huso dauricus   NA              55293      74.3   74.3  81%   5e-18 50.00  58         C0HJI7.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Atractosteus... alligator gar   7917       73.6   73.6  76%   9e-18 47.62  52         P09476.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Crotalus atrox  western diam... 8730       73.2   73.2  76%   1e-17 46.43  51         P01334.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Ptyas dhumnades NA              8587       73.2   73.2  76%   1e-17 46.43  51         P12708.1         
+RecName: Full=Insulin-like protein; Contains: RecName:...         Vigna unguic... cowpea          3917       72.4   72.4  78%   2e-17 48.84  51         P83770.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Petromyzon m... sea lamprey     7757       71.6   71.6  75%   5e-17 46.34  57         P68987.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Chimaera mon... rabbit fish     7871       71.6   71.6  76%   6e-17 50.00  59         P68991.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Polypterus s... gray bichir     55291      71.2   71.2  76%   8e-17 47.62  52         P0C236.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Torpedo marm... marbled elec... 7788       71.2   71.2  76%   1e-16 45.24  70         P12705.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Platichthys ... European flo... 8260       68.2   68.2  75%   1e-15 44.58  51         P09477.1         
+RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B...   Katsuwonus p... skipjack tuna   8226       68.2   68.2  75%   1e-15 44.58  51         C0HJI3.1         
+RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B...   Thunnus orie... Pacific blue... 8238       67.4   67.4  76%   2e-15 45.24  50         C0HJI5.1         
+RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B...   Katsuwonus p... skipjack tuna   8226       67.4   67.4  76%   2e-15 45.24  50         C0HJI2.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Amia calva      bowfin          7924       67.4   67.4  76%   3e-15 42.86  52         P29335.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Caranx sexfa... bigeye trevally 173346     67.0   67.0  75%   3e-15 43.37  51         C0HJI1.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Oncorhynchus... pink salmon     8017       67.0   67.0  75%   3e-15 43.37  50         P68989.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Lophius pisc... angler          8074       67.0   67.0  75%   4e-15 43.37  51         P69046.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Pagrus major    red seabream    143350     66.6   66.6  75%   4e-15 43.37  51         C0HJI4.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Gadus morhua... Baltic cod      8053       66.2   66.2  75%   7e-15 42.17  51         P01336.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Katsuwonus p... skipjack tuna   8226       65.9   65.9  76%   1e-14 40.48  50         P01340.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Anguilla ros... American eel    7938       65.5   65.5  75%   1e-14 43.37  51         P42633.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Myoxocephalu... shorthorn sc... 8097       65.1   65.1  75%   2e-14 44.58  50         P07453.1         
+RecName: Full=Insulin-1 [Batrachoididae gen. sp.]                 Batrachoidid... toadfish        8066       64.7   64.7  75%   3e-14 42.17  51         P01337.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Piaractus me... pacu            42528      64.7   64.7  75%   3e-14 43.37  52         P81881.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Squalus acan... spiny dogfish   7797       64.3   64.3  76%   4e-14 42.86  54         P12704.1         
+RecName: Full=Insulin 2; Contains: RecName: Full=Insulin B...     Batrachoidid... toadfish        8066       57.8   57.8  75%   1e-11 39.76  50         P01338.1         
+RecName: Full=Insulin-like peptide; Contains: RecName:...         Branchiostom... California l... 7738       54.7   54.7  75%   8e-09 33.72  305        P22334.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Myocastor co... nutria          10157      49.3   49.3  78%   3e-08 37.21  51         P01330.1         
+RecName: Full=Insulin-like growth factor 1; AltName:...           Canis lupus ... dog             9615       51.6   51.6  90%   3e-08 36.36  153        P33712.2         
+RecName: Full=Insulin-like growth factor 1; AltName:...           Coturnix jap... Japanese quail  93934      51.2   51.2  80%   3e-08 35.23  124        P51462.1         
+RecName: Full=Insulin-like growth factor 2; AltName:...           Cavia porcellus domestic gui... 10141      50.4   50.4  99%   5e-08 31.19  128        Q08279.1         
+RecName: Full=Insulin-like growth factor 1; AltName:...           Gallus gallus   chicken         9031       50.8   50.8  87%   6e-08 34.38  153        P18254.1         
+RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain... Proechimys g... casiragua       10163      48.1   48.1  78%   8e-08 37.21  50         P01331.1         
+RecName: Full=Insulin-like growth factor 2; AltName:...           Gallus gallus   chicken         9031       50.8   50.8  82%   9e-08 32.97  187        P33717.2         
+RecName: Full=Insulin-like growth factor 2; AltName:...           Bos taurus      domestic cattle 9913       50.8   50.8  94%   1e-07 33.01  179        P07456.4         
+RecName: Full=Insulin-like growth factor; Short=IGF; Flags:...    Myxine gluti... Atlantic hag... 7769       49.7   49.7  75%   1e-07 37.35  139        P22618.1         
+RecName: Full=Insulin-like growth factor 2; AltName:...           Homo sapiens    human           9606       49.7   49.7  94%   2e-07 33.98  180        P01344.1         
+RecName: Full=Insulin-like growth factor 2; AltName:...           Oncorhynchus... rainbow trout   8022       49.7   49.7  99%   3e-07 32.11  214        Q02816.1         
+RecName: Full=Insulin-like growth factor 1; AltName:...           Oncorhynchus... rainbow trout   8022       49.3   49.3  73%   3e-07 36.25  176        Q02815.1         
+RecName: Full=Insulin-like growth factor 2.L; AltName:...         Xenopus laevis  African claw... 8355       49.3   49.3  95%   4e-07 32.71  217        Q6INW9.2         
+RecName: Full=Insulin-like growth factor 1; AltName:...           Suncus murinus  house shrew     9378       47.0   47.0  75%   4e-07 34.15  81         Q28933.1         
+RecName: Full=Insulin-like growth factor 1; AltName:...           Oncorhynchus... coho salmon     8019       48.9   48.9  73%   5e-07 36.25  188        P17085.2         
+RecName: Full=Insulin-like growth factor 2.S; AltName:...         Xenopus laevis  African claw... 8355       49.3   49.3  95%   5e-07 32.71  217        Q90WW4.1         
+RecName: Full=Insulin-like growth factor 2; AltName:...           Equus caballus  horse           9796       48.1   48.1  94%   9e-07 33.01  181        P51459.2         
+RecName: Full=Insulin-like growth factor 1; AltName:...           Oryctolagus ... rabbit          9986       47.4   47.4  75%   1e-06 35.37  143        Q95222.3         
+RecName: Full=Insulin-like growth factor 1, juvenile form;...     Cyprinus carpio common carp     7962       47.8   47.8  73%   1e-06 35.00  161        Q90326.1         
+
+
+Alignments:
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Homo sapiens]
+Sequence ID: P01308.1 Length: 110
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Gorilla gorilla gorilla]
+Sequence ID: Q6YK33.1 Length: 110 
+Range 1: 1 to 110
+
+Score:223 bits(569), Expect:2e-76, 
+Method:Compositional matrix adjust., 
+Identities:110/110(100%), Positives:110/110(100%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+Sbjct  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Pongo pygmaeus]
+Sequence ID: Q8HXV2.1 Length: 110
+Range 1: 1 to 110
+
+Score:222 bits(565), Expect:8e-76, 
+Method:Compositional matrix adjust., 
+Identities:109/110(99%), Positives:109/110(99%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLLALLALWGPDPA AFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+Sbjct  1    MALWMRLLPLLALLALWGPDPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Pan troglodytes]
+Sequence ID: P30410.1 Length: 110
+Range 1: 1 to 110
+
+Score:221 bits(564), Expect:1e-75, 
+Method:Compositional matrix adjust., 
+Identities:108/110(98%), Positives:109/110(99%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLL LLALWGPDPA+AFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+Sbjct  1    MALWMRLLPLLVLLALWGPDPASAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Macaca fascicularis]
+Sequence ID: P30406.1 Length: 110
+Range 1: 1 to 110
+
+Score:219 bits(557), Expect:1e-74, 
+Method:Compositional matrix adjust., 
+Identities:108/110(98%), Positives:108/110(98%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLLALLALWGPDPA AFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+Sbjct  1    MALWMRLLPLLALLALWGPDPAPAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   PQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Chlorocebus aethiops]
+Sequence ID: P30407.1 Length: 110
+Range 1: 1 to 110
+
+Score:218 bits(554), Expect:4e-74, 
+Method:Compositional matrix adjust., 
+Identities:107/110(97%), Positives:107/110(97%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLLALLALWGPDP  AFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+Sbjct  1    MALWMRLLPLLALLALWGPDPVPAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   PQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B chain; Contains: RecName: Full=Insulin-2 A chain; Flags: Precursor [Rattus norvegicus]
+Sequence ID: P01323.1 Length: 110
+Range 1: 1 to 110
+
+Score:172 bits(436), Expect:3e-56, 
+Method:Compositional matrix adjust., 
+Identities:91/110(83%), Positives:96/110(87%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALW+R LPLLALL LW P PA AFV QHLCGSHLVEALYLVCGERGFFYTP +RRE ED
+Sbjct  1    MALWIRFLPLLALLILWEPRPAQAFVKQHLCGSHLVEALYLVCGERGFFYTPMSRREVED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QV Q+ELGGGPGAG LQ LALE + QKRGIV+QCCTSICSLYQLENYCN
+Sbjct  61   PQVAQLELGGGPGAGDLQTLALEVARQKRGIVDQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Cricetulus longicaudatus]
+Sequence ID: P01313.2 Length: 110
+Range 1: 1 to 110
+
+Score:172 bits(436), Expect:4e-56, 
+Method:Compositional matrix adjust., 
+Identities:91/110(83%), Positives:96/110(87%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            M LWMRLLPLL LL LW P+PA AFVNQHLCGSHLVEALYLVCGERGFFYTPK+RR  ED
+Sbjct  1    MTLWMRLLPLLTLLVLWEPNPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKSRRGVED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QV Q+ELGGGPGA  LQ LALE + QKRGIV+QCCTSICSLYQLENYCN
+Sbjct  61   PQVAQLELGGGPGADDLQTLALEVAQQKRGIVDQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Aotus trivirgatus]
+Sequence ID: P67972.1 Length: 108
+Range 1: 1 to 108
+
+Score:171 bits(433), Expect:1e-55, 
+Method:Compositional matrix adjust., 
+Identities:94/110(85%), Positives:99/110(90%), Gaps:2/110(1%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWM LLPLLALLALWGP+PA AFVNQHLCG HLVEALYLVCGERGFFY PKTRREAED
+Sbjct  1    MALWMHLLPLLALLALWGPEPAPAFVNQHLCGPHLVEALYLVCGERGFFYAPKTRREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQVGQVELGGG   GSL P  LEG +QKRG+V+QCCTSICSLYQL+NYCN
+Sbjct  61   LQVGQVELGGGSITGSLPP--LEGPMQKRGVVDQCCTSICSLYQLQNYCN  108
+
+
+
+
+>RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B chain; Contains: RecName: Full=Insulin-1 A chain; Flags: Precursor [Rattus norvegicus]
+Sequence ID: P01322.1 Length: 110
+Range 1: 1 to 110
+
+Score:171 bits(433), Expect:1e-55, 
+Method:Compositional matrix adjust., 
+Identities:91/110(83%), Positives:95/110(86%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMR LPLLALL LW P PA AFV QHLCG HLVEALYLVCGERGFFYTPK+RRE ED
+Sbjct  1    MALWMRFLPLLALLVLWEPKPAQAFVKQHLCGPHLVEALYLVCGERGFFYTPKSRREVED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QV Q+ELGGGP AG LQ LALE + QKRGIV+QCCTSICSLYQLENYCN
+Sbjct  61   PQVPQLELGGGPEAGDLQTLALEVARQKRGIVDQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Canis lupus familiaris]
+Sequence ID: P01321.1 Length: 110
+Range 1: 1 to 110
+
+Score:170 bits(430), Expect:3e-55, 
+Method:Compositional matrix adjust., 
+Identities:97/110(88%), Positives:98/110(89%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLLALLALW P P  AFVNQHLCGSHLVEALYLVCGERGFFYTPK RRE ED
+Sbjct  1    MALWMRLLPLLALLALWAPAPTRAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREVED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQV  VEL G PG G LQPLALEG+LQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   LQVRDVELAGAPGEGGLQPLALEGALQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B chain; Contains: RecName: Full=Insulin-2 A chain; Flags: Precursor [Mus musculus]
+Sequence ID: P01326.1 Length: 110
+Range 1: 1 to 110
+
+Score:169 bits(428), Expect:5e-55, 
+Method:Compositional matrix adjust., 
+Identities:90/110(82%), Positives:94/110(85%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMR LPLLALL LW   P  AFV QHLCGSHLVEALYLVCGERGFFYTP +RRE ED
+Sbjct  1    MALWMRFLPLLALLFLWESHPTQAFVKQHLCGSHLVEALYLVCGERGFFYTPMSRREVED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QV Q+ELGGGPGAG LQ LALE + QKRGIV+QCCTSICSLYQLENYCN
+Sbjct  61   PQVAQLELGGGPGAGDLQTLALEVAQQKRGIVDQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Psammomys obesus]
+Sequence ID: Q62587.1 Length: 110
+Range 1: 1 to 110
+
+Score:165 bits(418), Expect:2e-53, 
+Method:Compositional matrix adjust., 
+Identities:89/110(81%), Positives:94/110(85%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWMRLLPLLA L LW P PA AFVNQHLCGSHLVEALYLVCGERGFFYTPK RR  +D
+Sbjct  1    MALWMRLLPLLAFLILWEPSPAHAFVNQHLCGSHLVEALYLVCGERGFFYTPKFRRGVDD  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             Q+ Q+ELGG PGAG L+ LALE + QKRGIVEQCCT ICSLYQLENYCN
+Sbjct  61   PQMPQLELGGSPGAGDLRALALEVARQKRGIVEQCCTGICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Felis catus]
+Sequence ID: P06306.2 Length: 110
+Range 1: 1 to 110
+
+Score:163 bits(413), Expect:1e-52, 
+Method:Compositional matrix adjust., 
+Identities:89/110(81%), Positives:92/110(83%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MA W RLLPLLALL+LW P P  AFVNQHLCGSHLVEALYLVCGERGFFYTPK RREAED
+Sbjct  1    MAPWTRLLPLLALLSLWIPAPTRAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREAED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQ    ELG  PGAG LQP ALE  LQKRGIVEQCC S+CSLYQLE+YCN
+Sbjct  61   LQGKDAELGEAPGAGGLQPSALEAPLQKRGIVEQCCASVCSLYQLEHYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Ictidomys tridecemlineatus]
+Sequence ID: Q91XI3.1 Length: 110
+Range 1: 1 to 110
+
+Score:161 bits(407), Expect:1e-51, 
+Method:Compositional matrix adjust., 
+Identities:98/110(89%), Positives:101/110(91%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALW RLLPLLALLAL GPDPA AFVNQHLCGSHLVEALYLVCGERGFFYTPK+RRE E+
+Sbjct  1    MALWTRLLPLLALLALLGPDPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKSRREVEE  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             Q GQVELGGGPGAG  QPLALE +LQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   QQGGQVELGGGPGAGLPQPLALEMALQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Oryctolagus cuniculus]
+Sequence ID: P01311.2 Length: 110
+Range 1: 20 to 110
+
+Score:154 bits(389), Expect:5e-49, 
+Method:Compositional matrix adjust., 
+Identities:82/91(90%), Positives:85/91(93%), Gaps:0/91(0%)
+
+Query  20   DPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQP  79
+            DPA AFVNQHLCGSHLVEALYLVCGERGFFYTPK+RRE E+LQVGQ ELGGGPGAG LQP
+Sbjct  20   DPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKSRREVEELQVGQAELGGGPGAGGLQP  79
+
+Query  80   LALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             ALE +LQKRGIVEQCCTSICSLYQLENYCN
+Sbjct  80   SALELALQKRGIVEQCCTSICSLYQLENYCN  110
+
+
+
+
+>RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B chain; Contains: RecName: Full=Insulin-1 A chain; Flags: Precursor [Mus musculus]
+Sequence ID: P01325.1 Length: 108
+Range 1: 1 to 108
+
+Score:154 bits(389), Expect:5e-49, 
+Method:Compositional matrix adjust., 
+Identities:86/110(78%), Positives:91/110(82%), Gaps:2/110(1%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MAL +  LPLLALLALW P P  AFV QHLCG HLVEALYLVCGERGFFYTPK+RRE ED
+Sbjct  1    MALLVHFLPLLALLALWEPKPTQAFVKQHLCGPHLVEALYLVCGERGFFYTPKSRREVED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QV Q+ELGG P  G LQ LALE + QKRGIV+QCCTSICSLYQLENYCN
+Sbjct  61   PQVEQLELGGSP--GDLQTLALEVARQKRGIVDQCCTSICSLYQLENYCN  108
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Rodentia sp.]
+Sequence ID: P21563.1 Length: 108
+Range 1: 17 to 108
+
+Score:142 bits(358), Expect:2e-44, 
+Method:Compositional matrix adjust., 
+Identities:75/94(80%), Positives:79/94(84%), Gaps:3/94(3%)
+
+Query  18   GPDPAAAFVNQHLCGSHLVEALY-LVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGS  76
+            GPDPA AFVNQHLCGSHLVEALY LVCGERGFFYTP +RRE ED QVGQVELG GPGAGS
+Sbjct  17   GPDPAQAFVNQHLCGSHLVEALYILVCGERGFFYTPMSRREVEDPQVGQVELGAGPGAGS  76
+
+Query  77   LQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             Q LALE + Q R IV+QC + ICSLYQ ENYCN
+Sbjct  77   EQTLALEVARQAR-IVQQCTSGICSLYQ-ENYCN  108
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Chinchilla chinchilla]
+Sequence ID: P01327.2 Length: 86
+Range 1: 1 to 86
+
+Score:133 bits(335), Expect:4e-41, 
+Method:Compositional matrix adjust., 
+Identities:64/86(74%), Positives:71/86(82%), Gaps:0/86(0%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVN+HLCGSHLV+ALYLVCG+RGFFYTP    E ED QVGQ + G  P AG LQPLALE 
+Sbjct  1    FVNKHLCGSHLVDALYLVCGDRGFFYTPMAXXELEDPQVGQADPGVVPEAGRLQPLALEM  60
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+            +LQ  GIV+QCCTSIC+LYQLENYCN
+Sbjct  61   TLQXXGIVDQCCTSICTLYQLENYCN  86
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Sus scrofa]
+Sequence ID: P01315.2 Length: 108
+Range 1: 1 to 108
+
+Score:131 bits(329), Expect:6e-40, 
+Method:Compositional matrix adjust., 
+Identities:94/110(85%), Positives:95/110(86%), Gaps:2/110(1%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALW RLLPLLALLALW P PA AFVNQHLCGSHLVEALYLVCGERGFFYTPK RREAE+
+Sbjct  1    MALWTRLLPLLALLALWAPAPAQAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREAEN  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             Q G VELGG  G G LQ LALEG  QKRGIVEQCCTSICSLYQLENYCN
+Sbjct  61   PQAGAVELGG--GLGGLQALALEGPPQKRGIVEQCCTSICSLYQLENYCN  108
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Gallus gallus]
+Sequence ID: P67970.1 Length: 107
+Range 1: 1 to 107
+
+Score:129 bits(325), Expect:3e-39, 
+Method:Compositional matrix adjust., 
+Identities:70/110(64%), Positives:75/110(68%), Gaps:3/110(2%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALW+R LPLLALL   GP  + A  NQHLCGSHLVEALYLVCGERGFFY+PK RR+ E 
+Sbjct  1    MALWIRSLPLLALLVFSGPGTSYAAANQHLCGSHLVEALYLVCGERGFFYSPKARRDVEQ  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+              V    L G  G    Q    E    KRGIVEQCC + CSLYQLENYCN
+Sbjct  61   PLVSS-PLRGEAGVLPFQQEEYEKV--KRGIVEQCCHNTCSLYQLENYCN  107
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Cavia porcellus]
+Sequence ID: P01329.2 Length: 110
+Range 1: 1 to 110
+
+Score:127 bits(319), Expect:2e-38, 
+Method:Compositional matrix adjust., 
+Identities:76/110(69%), Positives:88/110(80%), Gaps:0/110(0%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWM LL +LALLALWGP+   AFV++HLCGS+LVE LY VC + GFFY PK RRE ED
+Sbjct  1    MALWMHLLTVLALLALWGPNTGQAFVSRHLCGSNLVETLYSVCQDDGFFYIPKDRRELED  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QV Q ELG G GAG LQPLALE +LQKRGIV+QCCT  C+ +QL++YCN
+Sbjct  61   PQVEQTELGMGLGAGGLQPLALEMALQKRGIVDQCCTGTCTRHQLQSYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Octodon degus]
+Sequence ID: P17715.2 Length: 109
+Range 1: 1 to 107
+
+Score:123 bits(308), Expect:1e-36, 
+Method:Compositional matrix adjust., 
+Identities:72/110(65%), Positives:82/110(74%), Gaps:3/110(2%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MA WM LL +LALLALWGP+   A+ +QHLCGS+LVEALY+ CG  G FY P  RRE ED
+Sbjct  1    MAPWMHLLTVLALLALWGPNSVQAYSSQHLCGSNLVEALYMTCGRSG-FYRPHDRRELED  59
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+            LQV Q EL  G  AG LQP ALE  LQKRGIV+QCC +IC+  QL+NYCN
+Sbjct  60   LQVEQAEL--GLEAGGLQPSALEMILQKRGIVDQCCNNICTFNQLQNYCN  107
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Equus caballus]
+Sequence ID: P01310.1 Length: 86
+Range 1: 1 to 86
+
+Score:121 bits(304), Expect:2e-36, 
+Method:Compositional matrix adjust., 
+Identities:73/86(85%), Positives:74/86(86%), Gaps:0/86(0%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHLCGSHLVEALYLVCGERGFFYTPK   EAED QVG+VELGGGPG G LQPLAL G
+Sbjct  1    FVNQHLCGSHLVEALYLVCGERGFFYTPKAXXEAEDPQVGEVELGGGPGLGGLQPLALAG  60
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+              Q  GIVEQCCT ICSLYQLENYCN
+Sbjct  61   PQQXXGIVEQCCTGICSLYQLENYCN  86
+
+
+
+
+>RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B chain; Contains: RecName: Full=Insulin-2 A chain; Flags: Precursor [Xenopus laevis]
+Sequence ID: P12707.2 Length: 106
+Range 1: 1 to 106
+
+Score:120 bits(302), Expect:9e-36, 
+Method:Compositional matrix adjust., 
+Identities:64/113(57%), Positives:73/113(64%), Gaps:10/113(8%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWM+ LPL+ +L    P+   A  NQHLCGSHLVEALYLVCG+RGFFY PK +R+ E 
+Sbjct  1    MALWMQCLPLVLVLLFSTPN-TEALANQHLCGSHLVEALYLVCGDRGFFYYPKIKRDIEQ  59
+
+Query  61   LQVGQVELGGGPGAGSLQPLAL---EGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QV       GP    L  +     E    KRGIVEQCC S CSL+QLENYCN
+Sbjct  60   AQV------NGPQDNELDGMQFQPQEYQKMKRGIVEQCCHSTCSLFQLENYCN  106
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Bos taurus]
+Sequence ID: P01317.2 Length: 105
+Range 1: 1 to 105
+
+Score:120 bits(301), Expect:1e-35, 
+Method:Compositional matrix adjust., 
+Identities:84/110(76%), Positives:86/110(78%), Gaps:5/110(4%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALW RL PLLALLALW P PA AFVNQHLCGSHLVEALYLVCGERGFFYTPK RRE E 
+Sbjct  1    MALWTRLRPLLALLALWPPPPARAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREVEG  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QVG +EL     AG      LEG  QKRGIVEQCC S+CSLYQLENYCN
+Sbjct  61   PQVGALEL-----AGGPGAGGLEGPPQKRGIVEQCCASVCSLYQLENYCN  105
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Ovis aries]
+Sequence ID: P01318.2 Length: 105
+Range 1: 1 to 105
+
+Score:119 bits(298), Expect:3e-35, 
+Method:Compositional matrix adjust., 
+Identities:83/110(75%), Positives:86/110(78%), Gaps:5/110(4%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALW RL+PLLALLALW P PA AFVNQHLCGSHLVEALYLVCGERGFFYTPK RRE E 
+Sbjct  1    MALWTRLVPLLALLALWAPAPAHAFVNQHLCGSHLVEALYLVCGERGFFYTPKARREVEG  60
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             QVG +EL     AG      LEG  QKRGIVEQCC  +CSLYQLENYCN
+Sbjct  61   PQVGALEL-----AGGPGAGGLEGPPQKRGIVEQCCAGVCSLYQLENYCN  105
+
+
+
+
+>RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B chain; Contains: RecName: Full=Insulin-1 A chain; Flags: Precursor [Xenopus laevis]
+Sequence ID: P12706.2 Length: 106
+Range 1: 1 to 106
+
+Score:119 bits(297), Expect:5e-35, 
+Method:Compositional matrix adjust., 
+Identities:64/113(57%), Positives:74/113(65%), Gaps:10/113(8%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALWM+ LPL+ +L    P+   A VNQHLCGSHLVEALYLVCG+RGFFY PK +R+ E 
+Sbjct  1    MALWMQCLPLVLVLFFSTPN-TEALVNQHLCGSHLVEALYLVCGDRGFFYYPKVKRDMEQ  59
+
+Query  61   LQVGQVELGGGPGAGSLQPLAL---EGSLQKRGIVEQCCTSICSLYQLENYCN  110
+                   L  GP    L  + L   E    KRGIVEQCC S CSL+QLE+YCN
+Sbjct  60   ------ALVSGPQDNELDGMQLQPQEYQKMKRGIVEQCCHSTCSLFQLESYCN  106
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Selasphorus rufus]
+Sequence ID: P51463.1 Length: 103
+Range 1: 14 to 103
+
+Score:110 bits(275), Expect:1e-31, 
+Method:Compositional matrix adjust., 
+Identities:60/96(63%), Positives:65/96(67%), Gaps:9/96(9%)
+
+Query  18   GPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSL  77
+            GP  + A VNQHLCGSHLVEALYLVCGERGFFY+PK RR+AE        L  GP  G +
+Sbjct  14   GPGTSHAAVNQHLCGSHLVEALYLVCGERGFFYSPKARRDAEH------PLVNGPLHGEV  67
+
+Query  78   QPLAL---EGSLQKRGIVEQCCTSICSLYQLENYCN  110
+              L     E    KRGIVEQCC + CSLYQLENYCN
+Sbjct  68   GDLPFQQEEFEKVKRGIVEQCCHNTCSLYQLENYCN  103
+
+
+
+
+>RecName: Full=Insulin, isoform 2; AltName: Full=INS-IGF2 readthrough transcript protein [Homo sapiens]
+Sequence ID: F8WCM5.1 Length: 200
+Range 1: 1 to 62
+
+Score:112 bits(281), Expect:2e-31, 
+Method:Compositional matrix adjust., 
+Identities:62/62(100%), Positives:62/62(100%), Gaps:0/62(0%)
+
+Query  1   MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+           MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED
+Sbjct  1   MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+
+Query  61  LQ  62
+           LQ
+Sbjct  61  LQ  62
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Anas platyrhynchos]
+Sequence ID: P01333.1 Length: 81
+Range 1: 3 to 81
+
+Score:95.9 bits(237), Expect:3e-26, 
+Method:Compositional matrix adjust., 
+Identities:52/85(61%), Positives:57/85(67%), Gaps:7/85(8%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG-S  85
+            NQHLCGSHLVEALYLVCGERGFFY+PKT  + E        L  GP  G +  L  +   
+Sbjct  3    NQHLCGSHLVEALYLVCGERGFFYSPKTXXDVEQ------PLVNGPLHGEVGELPFQHEE  56
+
+Query  86   LQKRGIVEQCCTSICSLYQLENYCN  110
+             Q  GIVEQCC + CSLYQLENYCN
+Sbjct  57   YQXXGIVEQCCENPCSLYQLENYCN  81
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Pantodon buchholzi]
+Sequence ID: Q98TA8.1 Length: 110
+Range 1: 1 to 110
+
+Score:96.7 bits(239), Expect:4e-26, 
+Method:Compositional matrix adjust., 
+Identities:54/111(49%), Positives:70/111(63%), Gaps:2/111(1%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MALW++   LL LL L  P   +A  +QHLCGSHLV+ALY+VCGE+GFFY PKT+R+ + 
+Sbjct  1    MALWLQAFTLLVLLVLSSPGAQSA-SSQHLCGSHLVDALYMVCGEKGFFYQPKTKRDVDP  59
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQ-KRGIVEQCCTSICSLYQLENYCN  110
+            L                 P   +G L+ KRGIVEQCC   C+++ L+NYCN
+Sbjct  60   LLGFLSPKSAQENEADEYPYKDQGDLKVKRGIVEQCCHHPCNIFDLQNYCN  110
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Balaenoptera physalus]
+Sequence ID: P67973.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Physeter macrocephalus]
+Sequence ID: P67974.1 Length: 51 
+Range 1: 1 to 51
+
+Score:90.9 bits(224), Expect:1e-24, 
+Method:Compositional matrix adjust., 
+Identities:50/86(58%), Positives:50/86(58%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHLCGSHLVEALYLVCGERGFFYTPK                               
+Sbjct  1    FVNQHLCGSHLVEALYLVCGERGFFYTPKA------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIVEQCCTSICSLYQLENYCN
+Sbjct  31   -----GIVEQCCTSICSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Acomys cahirinus]
+Sequence ID: P01324.1 Length: 51
+Range 1: 1 to 51
+
+Score:89.7 bits(221), Expect:3e-24, 
+Method:Compositional matrix adjust., 
+Identities:48/86(56%), Positives:51/86(59%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FV+QHLCGSHLVEALYLVCGERGFFYTPK+                              
+Sbjct  1    FVBQHLCGSHLVEALYLVCGERGFFYTPKS------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIV+QCCTSICSLYQLENYCN
+Sbjct  31   -----GIVDQCCTSICSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Oreochromis niloticus]
+Sequence ID: P81025.2 Length: 113
+Range 1: 3 to 113
+
+Score:91.7 bits(226), Expect:3e-24, 
+Method:Compositional matrix adjust., 
+Identities:51/114(45%), Positives:71/114(62%), Gaps:8/114(7%)
+
+Query  2    ALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDL  61
+            ALW++   LL L+ +  P   A    QHLCGSHLV+ALYLVCG+RGFFY P  RR+ + L
+Sbjct  3    ALWLQAFSLLVLMMVSWPGSQAVGGPQHLCGSHLVDALYLVCGDRGFFYNP--RRDVDPL  60
+
+Query  62   QVGQV--ELGGGPGAGSLQPLALEGSLQ---KRGIVEQCCTSICSLYQLENYCN  110
+             +G +  + GG    G    +  +  ++   KRGIVE+CC   C+++ L+NYCN
+Sbjct  61   -LGFLPPKAGGAVVQGGENEVTFKDQMEMMVKRGIVEECCHKPCTIFDLQNYCN  113
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Elephas maximus]
+Sequence ID: P01316.1 Length: 51
+Range 1: 1 to 51
+
+Score:89.7 bits(221), Expect:4e-24, 
+Method:Compositional matrix adjust., 
+Identities:49/86(57%), Positives:50/86(58%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHLCGSHLVEALYLVCGERGFFYTPKT                              
+Sbjct  1    FVNQHLCGSHLVEALYLVCGERGFFYTPKT------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIVEQCCT +CSLYQLENYCN
+Sbjct  31   -----GIVEQCCTGVCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Lophius americanus]
+Sequence ID: P69045.1 Length: 116
+Range 1: 3 to 116
+
+Score:90.5 bits(223), Expect:1e-23, 
+Method:Compositional matrix adjust., 
+Identities:53/122(43%), Positives:68/122(55%), Gaps:21/122(17%)
+
+Query  2    ALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDL  61
+            ALW++   LL LL +  P   A    QHLCGSHLV+ALYLVCG+RGFFY PK  R+ + L
+Sbjct  3    ALWLQSFSLLVLLVVSWPGSQAVAPAQHLCGSHLVDALYLVCGDRGFFYNPK--RDVDQL  60
+
+Query  62   QVGQVELGGGP----------GAGSLQPLALEGSLQ---KRGIVEQCCTSICSLYQLENY  108
+                  LG  P              +   A +  ++   KRGIVEQCC   C+++ L+NY
+Sbjct  61   ------LGFLPPKSGGAAAAGADNEVAEFAFKDQMEMMVKRGIVEQCCHRPCNIFDLQNY  114
+
+Query  109  CN  110
+            CN
+Sbjct  115  CN  116
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Verasper moseri]
+Sequence ID: Q9W7R2.1 Length: 115
+Range 1: 3 to 115
+
+Score:90.1 bits(222), Expect:1e-23, 
+Method:Compositional matrix adjust., 
+Identities:52/121(43%), Positives:66/121(54%), Gaps:20/121(16%)
+
+Query  2    ALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDL  61
+            ALW++ + LL L+ +      A    QHLCG+HLV+ALYLVCGERGFFYTPK  R+ + L
+Sbjct  3    ALWLQSVSLLVLMLVSWSGSQAVLPPQHLCGAHLVDALYLVCGERGFFYTPK--RDVDPL  60
+
+Query  62   QVGQVELGGGPGAGSLQPLALEGS------------LQKRGIVEQCCTSICSLYQLENYC  109
+                  LG  P          E              + KRGIVEQCC   C+++ L+NYC
+Sbjct  61   ------LGFLPAKSGGAAAGGENEVAEFAFKDQMEMMVKRGIVEQCCHKPCNIFDLQNYC  114
+
+Query  110  N  110
+            N
+Sbjct  115  N  115
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Balaenoptera borealis]
+Sequence ID: P01314.1 Length: 51
+Range 1: 1 to 51
+
+Score:87.0 bits(214), Expect:4e-23, 
+Method:Compositional matrix adjust., 
+Identities:48/86(56%), Positives:48/86(55%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHLCGSHLVEALYLVCGERGFFYTPK                               
+Sbjct  1    FVNQHLCGSHLVEALYLVCGERGFFYTPKA------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIVEQCC S CSLYQLENYCN
+Sbjct  31   -----GIVEQCCASTCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Camelus dromedarius]
+Sequence ID: P01320.1 Length: 51
+Range 1: 1 to 51
+
+Score:86.7 bits(213), Expect:5e-23, 
+Method:Compositional matrix adjust., 
+Identities:47/86(55%), Positives:48/86(55%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            F NQHLCGSHLVEALYLVCGERGFFYTPK                               
+Sbjct  1    FANQHLCGSHLVEALYLVCGERGFFYTPKA------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIVEQCC S+CSLYQLENYCN
+Sbjct  31   -----GIVEQCCASVCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Capra hircus]
+Sequence ID: P01319.1 Length: 51
+Range 1: 1 to 51
+
+Score:85.9 bits(211), Expect:1e-22, 
+Method:Compositional matrix adjust., 
+Identities:47/86(55%), Positives:48/86(55%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHLCGSHLVEALYLVCGERGFFYTPK                               
+Sbjct  1    FVNQHLCGSHLVEALYLVCGERGFFYTPKA------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIVEQCC  +CSLYQLENYCN
+Sbjct  31   -----GIVEQCCAGVCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Saimiri sciureus]
+Sequence ID: P67971.1 Length: 51
+Range 1: 1 to 51
+
+Score:85.1 bits(209), Expect:2e-22, 
+Method:Compositional matrix adjust., 
+Identities:46/86(53%), Positives:49/86(56%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHLCG HLVEALYLVCGERGFFY PKT                              
+Sbjct  1    FVNQHLCGPHLVEALYLVCGERGFFYAPKT------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 G+V+QCCTSICSLYQL+NYCN
+Sbjct  31   -----GVVDQCCTSICSLYQLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Cyprinus carpio]
+Sequence ID: P01335.1 Length: 108
+Range 1: 1 to 108
+
+Score:86.3 bits(212), Expect:4e-22, 
+Method:Compositional matrix adjust., 
+Identities:53/123(43%), Positives:70/123(56%), Gaps:28/123(22%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            MA+W++   LL LLA+   + A A   QHLCGSHLV+ALYLVCG  GFFY PK  R+ + 
+Sbjct  1    MAVWIQAGALLFLLAVSSVN-ANAGAPQHLCGSHLVDALYLVCGPTGFFYNPK--RDVD-  56
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGS-------------LQKRGIVEQCCTSICSLYQLEN  107
+                       P  G L P + + +             ++KRGIVEQCC   CS+++L+N
+Sbjct  57   -----------PPLGFLPPKSAQETEVADFAFKDHAEVIRKRGIVEQCCHKPCSIFELQN  105
+
+Query  108  YCN  110
+            YCN
+Sbjct  106  YCN  108
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Didelphis virginiana]
+Sequence ID: P18109.1 Length: 51
+Range 1: 2 to 51
+
+Score:84.3 bits(207), Expect:5e-22, 
+Method:Compositional matrix adjust., 
+Identities:47/85(55%), Positives:47/85(55%), Gaps:35/85(41%)
+
+Query  26   VNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGS  85
+            VNQHLCGSHLVEALYLVCGERGFFYTPK                                
+Sbjct  2    VNQHLCGSHLVEALYLVCGERGFFYTPKA-------------------------------  30
+
+Query  86   LQKRGIVEQCCTSICSLYQLENYCN  110
+                GIVEQCC SICSLYQLE YCN
+Sbjct  31   ----GIVEQCCNSICSLYQLETYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Oncorhynchus keta]
+Sequence ID: P04667.2 Length: 105
+Range 1: 19 to 105
+
+Score:84.0 bits(206), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:47/93(51%), Positives:58/93(62%), Gaps:6/93(6%)
+
+Query  18   GPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSL  77
+            G D AAA   QHLCGSHLV+ALYLVCGE+GFFYTPK  R+ + L +G +           
+Sbjct  19   GVDAAAA---QHLCGSHLVDALYLVCGEKGFFYTPK--RDVDPL-IGFLSPKSAKENEEY  72
+
+Query  78   QPLALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+                    + KRGIVEQCC   C+++ L+NYCN
+Sbjct  73   PFKDQTEMMVKRGIVEQCCHKPCNIFDLQNYCN  105
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Cairina moschata]
+Sequence ID: P68243.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Anser anser anser]
+Sequence ID: P68245.1 Length: 51 
+Range 1: 3 to 51
+
+Score:80.5 bits(197), Expect:1e-20, 
+Method:Compositional matrix adjust., 
+Identities:45/84(54%), Positives:47/84(55%), Gaps:35/84(41%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQHLCGSHLVEALYLVCGERGFFY+PKT                                
+Sbjct  3    NQHLCGSHLVEALYLVCGERGFFYSPKT--------------------------------  30
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GIVEQCC + CSLYQLENYCN
+Sbjct  31   ---GIVEQCCENPCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Meleagris gallopavo]
+Sequence ID: P67968.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Struthio camelus]
+Sequence ID: P67969.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Trachemys dorbigni]
+Sequence ID: P69047.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Trachemys scripta]
+Sequence ID: P69048.1 Length: 51 
+Range 1: 3 to 51
+
+Score:80.1 bits(196), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:44/84(52%), Positives:46/84(54%), Gaps:35/84(41%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQHLCGSHLVEALYLVCGERGFFY+PK                                 
+Sbjct  3    NQHLCGSHLVEALYLVCGERGFFYSPKA--------------------------------  30
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GIVEQCC + CSLYQLENYCN
+Sbjct  31   ---GIVEQCCHNTCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Callorhinchus milii]
+Sequence ID: P13190.2 Length: 89
+Range 1: 3 to 89
+
+Score:80.5 bits(197), Expect:5e-20, 
+Method:Compositional matrix adjust., 
+Identities:46/87(53%), Positives:51/87(58%), Gaps:3/87(3%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQV-GQVELGGGPGAGSLQPL--ALE  83
+             Q LCGSHLV+ALY VCGERGFFY+PK  R+   L     +E           P    L 
+Sbjct  3    TQRLCGSHLVDALYFVCGERGFFYSPKQIRDVGPLSAFRDLEPPLDTEMEDRFPYRQQLA  62
+
+Query  84   GSLQKRGIVEQCCTSICSLYQLENYCN  110
+            GS  KRGIVEQCC + CSL  LE YCN
+Sbjct  63   GSKMKRGIVEQCCHNTCSLVNLEGYCN  89
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Acipenser gueldenstaedtii]
+Sequence ID: P81423.1 Length: 52
+Range 1: 3 to 52
+
+Score:79.3 bits(194), Expect:6e-20, 
+Method:Compositional matrix adjust., 
+Identities:45/84(54%), Positives:45/84(53%), Gaps:34/84(40%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQHLCGSHLVEALYLVCGERGFFYTP                                  
+Sbjct  3    NQHLCGSHLVEALYLVCGERGFFYTPN---------------------------------  29
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+             K GIVEQCC S CSLY LENYCN
+Sbjct  30   -KVGIVEQCCHSPCSLYDLENYCN  52
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Hystrix cristata]
+Sequence ID: P01328.1 Length: 51
+Range 1: 1 to 51
+
+Score:79.0 bits(193), Expect:6e-20, 
+Method:Compositional matrix adjust., 
+Identities:43/86(50%), Positives:46/86(53%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHLCGSHLVEALYLVCG  GFFY PK                               
+Sbjct  1    FVNQHLCGSHLVEALYLVCGNDGFFYRPKA------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIV+QCCT +CSLYQL+NYCN
+Sbjct  31   -----GIVDQCCTGVCSLYQLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Danio rerio]
+Sequence ID: O73727.1 Length: 108
+Range 1: 27 to 108
+
+Score:79.7 bits(195), Expect:1e-19, 
+Method:Compositional matrix adjust., 
+Identities:44/90(49%), Positives:56/90(62%), Gaps:15/90(16%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGS--  85
+            QHLCGSHLV+ALYLVCG  GFFY PK  R+ E L      LG  P   + +    + +  
+Sbjct  27   QHLCGSHLVDALYLVCGPTGFFYNPK--RDVEPL------LGFLPPKSAQETEVADFAFK  78
+
+Query  86   -----LQKRGIVEQCCTSICSLYQLENYCN  110
+                 ++KRGIVEQCC   CS+++L+NYCN
+Sbjct  79   DHAELIRKRGIVEQCCHKPCSIFELQNYCN  108
+
+
+
+
+>RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B chain; Contains: RecName: Full=Insulin-2 A chain [Huso dauricus]
+Sequence ID: C0HJI8.1 Length: 52
+Range 1: 3 to 52
+
+Score:78.2 bits(191), Expect:2e-19, 
+Method:Compositional matrix adjust., 
+Identities:44/84(52%), Positives:45/84(53%), Gaps:34/84(40%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQHLCG+HLVEALYLVCGERGFFYTP                                  
+Sbjct  3    NQHLCGAHLVEALYLVCGERGFFYTPN---------------------------------  29
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+             K GIVEQCC S CSLY LENYCN
+Sbjct  30   -KVGIVEQCCHSPCSLYDLENYCN  52
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Ornithorhynchus anatinus]
+Sequence ID: Q9TQY7.2 Length: 51
+Range 1: 1 to 51
+
+Score:75.1 bits(183), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/86(47%), Positives:46/86(53%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            F NQHLCGSHLVEALYLVCGE+GF+Y P+                               
+Sbjct  1    FPNQHLCGSHLVEALYLVCGEKGFYYIPRM------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIVE+CC  +CS+YQLENYCN
+Sbjct  31   -----GIVEECCKGVCSMYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Myxine glutinosa]
+Sequence ID: P01342.1 Length: 115
+Range 1: 10 to 115
+
+Score:77.0 bits(188), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:44/107(41%), Positives:54/107(50%), Gaps:4/107(3%)
+
+Query  7    LLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQV  66
+            ++PL+ LL+   P  A      HLCG  LV ALY+ CG RGFFY P   +         +
+Sbjct  10   VIPLVLLLS-RAPPSADTRTTGHLCGKDLVNALYIACGVRGFFYDPTKMKRDTGALAAFL  68
+
+Query  67   ELGGGPGAGSLQPLAL---EGSLQKRGIVEQCCTSICSLYQLENYCN  110
+             L       S    ++   E    KRGIVEQCC   CS+Y LENYCN
+Sbjct  69   PLAYAEDNESQDDESIGINEVLKSKRGIVEQCCHKRCSIYDLENYCN  115
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Alligator mississippiensis]
+Sequence ID: P12703.2 Length: 51
+Range 1: 3 to 51
+
+Score:75.1 bits(183), Expect:2e-18, 
+Method:Compositional matrix adjust., 
+Identities:42/84(50%), Positives:45/84(53%), Gaps:35/84(41%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQ LCGSHLV+ALYLVCGERGFFY+PK                                 
+Sbjct  3    NQRLCGSHLVDALYLVCGERGFFYSPKG--------------------------------  30
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GIVEQCC + CSLYQLENYCN
+Sbjct  31   ---GIVEQCCHNTCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B chain; Contains: RecName: Full=Insulin-1 A chain [Huso dauricus]
+Sequence ID: C0HJI7.1 Length: 58
+Range 1: 3 to 58
+
+Score:74.3 bits(181), Expect:5e-18, 
+Method:Compositional matrix adjust., 
+Identities:45/90(50%), Positives:47/90(52%), Gaps:35/90(38%)
+
+Query  22   AAAFVNQHL-CGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPL  80
+            + A  NQHL CG+HLVEALYLVCGERGFFYTP                            
+Sbjct  3    SKAAANQHLWCGAHLVEALYLVCGERGFFYTPN---------------------------  35
+
+Query  81   ALEGSLQKRGIVEQCCTSICSLYQLENYCN  110
+                   K GIVEQCC S CSLY LENYCN
+Sbjct  36   -------KVGIVEQCCHSPCSLYDLENYCN  58
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Atractosteus spatula]
+Sequence ID: P09476.1 Length: 52
+Range 1: 3 to 52
+
+Score:73.6 bits(179), Expect:9e-18, 
+Method:Compositional matrix adjust., 
+Identities:40/84(48%), Positives:44/84(52%), Gaps:34/84(40%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQHLCGSHLVEALYLVCGE+GFFY P                                  
+Sbjct  3    NQHLCGSHLVEALYLVCGEKGFFYNP----------------------------------  28
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+             K GIVEQCC   C++Y+LENYCN
+Sbjct  29   NKVGIVEQCCHKPCTIYELENYCN  52
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Crotalus atrox]
+Sequence ID: P01334.1 Length: 51
+Range 1: 3 to 51
+
+Score:73.2 bits(178), Expect:1e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/84(46%), Positives:46/84(54%), Gaps:35/84(41%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQ LCGSHLVEAL+L+CGERGF+Y+P++                                
+Sbjct  3    NQRLCGSHLVEALFLICGERGFYYSPRS--------------------------------  30
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GIVEQCC + CSLYQLENYCN
+Sbjct  31   ---GIVEQCCENTCSLYQLENYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Ptyas dhumnades]
+Sequence ID: P12708.1 Length: 51
+Range 1: 3 to 51
+
+Score:73.2 bits(178), Expect:1e-17, 
+Method:Compositional matrix adjust., 
+Identities:39/84(46%), Positives:46/84(54%), Gaps:35/84(41%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            NQ LCGSHLVEAL+L+CGERGF+Y+P+T                                
+Sbjct  3    NQRLCGSHLVEALFLICGERGFYYSPRT--------------------------------  30
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GIVEQCC + CSLY+LENYCN
+Sbjct  31   ---GIVEQCCENTCSLYELENYCN  51
+
+
+
+
+>RecName: Full=Insulin-like protein; Contains: RecName: Full=Insulin-like protein B chain; Contains: RecName: Full=Insulin-like protein A chain [Vigna unguiculata]
+Sequence ID: P83770.1 Length: 51
+Range 1: 1 to 51
+
+Score:72.4 bits(176), Expect:2e-17, 
+Method:Compositional matrix adjust., 
+Identities:42/86(49%), Positives:43/86(50%), Gaps:35/86(40%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            FVNQHL GSHLVEALYLV GERGFFYTPK                               
+Sbjct  1    FVNQHLXGSHLVEALYLVXGERGFFYTPKA------------------------------  30
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIVEQ   S+ SLYQLENY N
+Sbjct  31   -----GIVEQXXASVXSLYQLENYXN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Petromyzon marinus]
+Sequence ID: P68987.1 Length: 57
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Lampetra fluviatilis]
+Sequence ID: P68988.1 Length: 57 
+Range 1: 10 to 57
+
+Score:71.6 bits(174), Expect:5e-17, 
+Method:Compositional matrix adjust., 
+Identities:38/82(46%), Positives:42/82(51%), Gaps:34/82(41%)
+
+Query  29   HLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQK  88
+            HLCGSHLVEALY+VCG+RGFFYTP                                   K
+Sbjct  10   HLCGSHLVEALYVVCGDRGFFYTP----------------------------------SK  35
+
+Query  89   RGIVEQCCTSICSLYQLENYCN  110
+             GIVEQCC   CS+Y +ENYCN
+Sbjct  36   TGIVEQCCHRKCSIYDMENYCN  57
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Chimaera monstrosa]
+Sequence ID: P68991.1 Length: 59
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Hydrolagus colliei]
+Sequence ID: P68992.1 Length: 59 
+Range 1: 3 to 59
+
+Score:71.6 bits(174), Expect:6e-17, 
+Method:Compositional matrix adjust., 
+Identities:42/84(50%), Positives:46/84(54%), Gaps:27/84(32%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+             Q LCGSHLV+ALY VCGERGFFY+PK  RE                   L+PL      
+Sbjct  3    TQRLCGSHLVDALYFVCGERGFFYSPKPIRE-------------------LEPLL-----  38
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GIVEQCC + CSL  LE YCN
+Sbjct  39   ---GIVEQCCHNTCSLANLEGYCN  59
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Polypterus senegalus]
+Sequence ID: P0C236.1 Length: 52
+Range 1: 3 to 52
+
+Score:71.2 bits(173), Expect:8e-17, 
+Method:Compositional matrix adjust., 
+Identities:40/84(48%), Positives:42/84(50%), Gaps:34/84(40%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            N+HLCGSHLVEALYLVCG RGFFY P                                  
+Sbjct  3    NRHLCGSHLVEALYLVCGNRGFFYIP----------------------------------  28
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+             K GIVEQCC + CSLY  ENYCN
+Sbjct  29   SKMGIVEQCCDTPCSLYDPENYCN  52
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain; Flags: Precursor [Torpedo marmorata]
+Sequence ID: P12705.1 Length: 70
+Range 1: 3 to 70
+
+Score:71.2 bits(173), Expect:1e-16, 
+Method:Compositional matrix adjust., 
+Identities:38/84(45%), Positives:44/84(52%), Gaps:16/84(19%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            +QHLCGSHLVEALY VCG +GF+Y PK     + L        GG               
+Sbjct  3    SQHLCGSHLVEALYFVCGPKGFYYLPKAXXFVDSLAGYSKHQNGG---------------  47
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GIVE CC + CSL+ LE YCN
+Sbjct  48   -ISGIVEHCCHNTCSLFDLEGYCN  70
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Platichthys flesus]
+Sequence ID: P09477.1 Length: 51
+Range 1: 5 to 51
+
+Score:68.2 bits(165), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:37/83(45%), Positives:43/83(51%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCG+HLV+ALYLVCGERGFFYTPK                                  
+Sbjct  5    QHLCGAHLVDALYLVCGERGFFYTPK----------------------------------  30
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C+++ L+NYCN
+Sbjct  31   --GIVEQCCHKPCNIFDLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B chain; Contains: RecName: Full=Insulin-2 A chain [Katsuwonus pelamis]
+Sequence ID: C0HJI3.1 Length: 51
+Range 1: 5 to 51
+
+Score:68.2 bits(165), Expect:1e-15, 
+Method:Compositional matrix adjust., 
+Identities:37/83(45%), Positives:42/83(50%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCGERGFFY PK                                  
+Sbjct  5    QHLCGSHLVDALYLVCGERGFFYNPK----------------------------------  30
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C+++ L+NYCN
+Sbjct  31   --GIVEQCCHKPCNIFDLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B chain; Contains: RecName: Full=Insulin-1 A chain [Thunnus orientalis]
+Sequence ID: C0HJI5.1 Length: 50
+Range 1: 3 to 50
+
+Score:67.4 bits(163), Expect:2e-15, 
+Method:Compositional matrix adjust., 
+Identities:38/84(45%), Positives:43/84(51%), Gaps:36/84(42%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            +QHLCGSHLVEAL LVCG+RGFFY P                                  
+Sbjct  3    SQHLCGSHLVEALNLVCGDRGFFYNP----------------------------------  28
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+              RGIVEQCC   CS+++LENYCN
+Sbjct  29   --RGIVEQCCHRPCSMFELENYCN  50
+
+
+
+
+>RecName: Full=Insulin-1; Contains: RecName: Full=Insulin-1 B chain; Contains: RecName: Full=Insulin-1 A chain [Katsuwonus pelamis]
+Sequence ID: C0HJI2.1 Length: 50
+Range 1: 3 to 50
+
+Score:67.4 bits(163), Expect:2e-15, 
+Method:Compositional matrix adjust., 
+Identities:38/84(45%), Positives:43/84(51%), Gaps:36/84(42%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            +QHLCGSHLVEAL LVCG+RGFFY P                                  
+Sbjct  3    SQHLCGSHLVEALNLVCGDRGFFYNP----------------------------------  28
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+              RGIVEQCC   CS+++LENYCN
+Sbjct  29   --RGIVEQCCHRPCSIFELENYCN  50
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Amia calva]
+Sequence ID: P29335.1 Length: 52
+Range 1: 3 to 52
+
+Score:67.4 bits(163), Expect:3e-15, 
+Method:Compositional matrix adjust., 
+Identities:36/84(43%), Positives:42/84(50%), Gaps:34/84(40%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            +QHLCGSHLVEAL+LVCGE GFFY P                                  
+Sbjct  3    SQHLCGSHLVEALFLVCGESGFFYNP----------------------------------  28
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+             K GIVEQCC   C++Y++E YCN
+Sbjct  29   NKSGIVEQCCLKPCTIYEMEKYCN  52
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Caranx sexfasciatus]
+Sequence ID: C0HJI1.1 Length: 51
+>RecName: Full=Insulin-2; Contains: RecName: Full=Insulin-2 B chain; Contains: RecName: Full=Insulin-2 A chain [Thunnus orientalis]
+Sequence ID: C0HJI6.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Seriola quinqueradiata]
+Sequence ID: C0HJT9.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Thunnus thynnus]
+Sequence ID: P01339.1 Length: 51 
+Range 1: 5 to 51
+
+Score:67.0 bits(162), Expect:3e-15, 
+Method:Compositional matrix adjust., 
+Identities:36/83(43%), Positives:42/83(50%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG+RGFFY PK                                  
+Sbjct  5    QHLCGSHLVDALYLVCGDRGFFYNPK----------------------------------  30
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C+++ L+NYCN
+Sbjct  31   --GIVEQCCHKPCNIFDLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Oncorhynchus gorbuscha]
+Sequence ID: P68989.1 Length: 50
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Oncorhynchus kisutch]
+Sequence ID: P68990.1 Length: 50 
+Range 1: 4 to 50
+
+Score:67.0 bits(162), Expect:3e-15, 
+Method:Compositional matrix adjust., 
+Identities:36/83(43%), Positives:42/83(50%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCGE+GFFY PK                                  
+Sbjct  4    QHLCGSHLVDALYLVCGEKGFFYNPK----------------------------------  29
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C+++ L+NYCN
+Sbjct  30   --GIVEQCCHKPCNIFDLQNYCN  50
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Lophius piscatorius]
+Sequence ID: P69046.1 Length: 51
+Range 1: 5 to 51
+
+Score:67.0 bits(162), Expect:4e-15, 
+Method:Compositional matrix adjust., 
+Identities:36/83(43%), Positives:42/83(50%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG+RGFFY PK                                  
+Sbjct  5    QHLCGSHLVDALYLVCGDRGFFYNPK----------------------------------  30
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C+++ L+NYCN
+Sbjct  31   --GIVEQCCHRPCNIFDLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Pagrus major]
+Sequence ID: C0HJI4.1 Length: 51
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Platax teira]
+Sequence ID: C0HJU0.1 Length: 51 
+Range 1: 5 to 51
+
+Score:66.6 bits(161), Expect:4e-15, 
+Method:Compositional matrix adjust., 
+Identities:36/83(43%), Positives:42/83(50%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG+RGFFY PK                                  
+Sbjct  5    QHLCGSHLVDALYLVCGDRGFFYNPK----------------------------------  30
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C+++ L+NYCN
+Sbjct  31   --GIVEQCCHRPCNIFDLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Gadus morhua callarias]
+Sequence ID: P01336.1 Length: 51
+Range 1: 5 to 51
+
+Score:66.2 bits(160), Expect:7e-15, 
+Method:Compositional matrix adjust., 
+Identities:35/83(42%), Positives:41/83(49%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG+RGFFY PK                                  
+Sbjct  5    QHLCGSHLVDALYLVCGDRGFFYNPK----------------------------------  30
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIV+QCC   C ++ L+NYCN
+Sbjct  31   --GIVDQCCHRPCDIFDLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Katsuwonus pelamis]
+Sequence ID: P01340.1 Length: 50
+Range 1: 3 to 50
+
+Score:65.9 bits(159), Expect:1e-14, 
+Method:Compositional matrix adjust., 
+Identities:34/84(40%), Positives:41/84(48%), Gaps:36/84(42%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            N HLCGSHLVEALYLVCGERGFFY PK                                 
+Sbjct  3    NPHLCGSHLVEALYLVCGERGFFYQPK---------------------------------  29
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+               GI ++CC   C +++L++YCN
+Sbjct  30   ---GIHZZCCHKPCBIFZLZBYCN  50
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Anguilla rostrata]
+Sequence ID: P42633.1 Length: 51
+Range 1: 4 to 51
+
+Score:65.5 bits(158), Expect:1e-14, 
+Method:Compositional matrix adjust., 
+Identities:36/83(43%), Positives:40/83(48%), Gaps:35/83(42%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLVEALYLVCG  GFF+ P                                   
+Sbjct  4    QHLCGSHLVEALYLVCGSNGFFFNP-----------------------------------  28
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+            K GIVEQCC   CS++ L+NYCN
+Sbjct  29   KDGIVEQCCHKPCSIFDLQNYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Myoxocephalus scorpius]
+Sequence ID: P07453.1 Length: 50
+Range 1: 4 to 50
+
+Score:65.1 bits(157), Expect:2e-14, 
+Method:Compositional matrix adjust., 
+Identities:37/83(45%), Positives:41/83(49%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG+RGFFY PK                                  
+Sbjct  4    QHLCGSHLVDALYLVCGDRGFFYNPK----------------------------------  29
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C++  LENYCN
+Sbjct  30   --GIVEQCCHRPCNIRVLENYCN  50
+
+
+
+
+>RecName: Full=Insulin-1 [Batrachoididae gen. sp.]
+Sequence ID: P01337.1 Length: 51
+Range 1: 5 to 51
+
+Score:64.7 bits(156), Expect:3e-14, 
+Method:Compositional matrix adjust., 
+Identities:35/83(42%), Positives:41/83(49%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG+RGFFY PK                                  
+Sbjct  5    QHLCGSHLVDALYLVCGDRGFFYNPK----------------------------------  30
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C ++ L++YCN
+Sbjct  31   --GIVEQCCHRPCDIFDLQSYCN  51
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Piaractus mesopotamicus]
+Sequence ID: P81881.1 Length: 52
+Range 1: 6 to 52
+
+Score:64.7 bits(156), Expect:3e-14, 
+Method:Compositional matrix adjust., 
+Identities:36/83(43%), Positives:40/83(48%), Gaps:36/83(43%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG  GFFY PK                                  
+Sbjct  6    QHLCGSHLVDALYLVCGPSGFFYNPK----------------------------------  31
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   CS++ L+NYCN
+Sbjct  32   --GIVEQCCHKPCSIFDLQNYCN  52
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Squalus acanthias]
+Sequence ID: P12704.1 Length: 54
+Range 1: 3 to 53
+
+Score:64.3 bits(155), Expect:4e-14, 
+Method:Compositional matrix adjust., 
+Identities:36/84(43%), Positives:41/84(48%), Gaps:33/84(39%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            +QHLCGSHLVEALY VCG +GF+Y PK                                 
+Sbjct  3    SQHLCGSHLVEALYFVCGPKGFYYLPK---------------------------------  29
+
+Query  87   QKRGIVEQCCTSICSLYQLENYCN  110
+             + GIVE CC + CSLY LE YCN
+Sbjct  30   BZVGIVEHCCHNTCSLYDLEGYCN  53
+
+
+
+
+>RecName: Full=Insulin 2; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Batrachoididae gen. sp.]
+Sequence ID: P01338.1 Length: 50
+Range 1: 5 to 50
+
+Score:57.8 bits(138), Expect:1e-11, 
+Method:Compositional matrix adjust., 
+Identities:33/83(40%), Positives:38/83(45%), Gaps:37/83(44%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            QHLCGSHLV+ALYLVCG+RGFFY                                     
+Sbjct  5    QHLCGSHLVDALYLVCGDRGFFYN------------------------------------  28
+
+Query  88   KRGIVEQCCTSICSLYQLENYCN  110
+              GIVEQCC   C  + L++YCN
+Sbjct  29   -SGIVEQCCHRPCDKFDLQSYCN  50
+
+
+
+
+>RecName: Full=Insulin-like peptide; Contains: RecName: Full=Insulin-like peptide B chain; Contains: RecName: Full=Insulin-like peptide A chain; Flags: Precursor [Branchiostoma californiense]
+Sequence ID: P22334.1 Length: 305
+Range 1: 25 to 101
+
+Score:54.7 bits(130), Expect:8e-09, 
+Method:Compositional matrix adjust., 
+Identities:29/86(34%), Positives:47/86(54%), Gaps:12/86(13%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPK---TRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            ++LCGS L + L  VCG RG+   P+   ++R  + +   Q +   G         A+  
+Sbjct  25   EYLCGSTLADVLSFVCGNRGYNSQPRRSVSKRAIDFISEQQAKDYMG---------AMPH  75
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+              ++RG+VE+CC ++C   QLE+YCN
+Sbjct  76   IRRRRGLVEECCYNVCDYSQLESYCN  101
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Myocastor coypus]
+Sequence ID: P01330.1 Length: 51
+Range 1: 1 to 50
+
+Score:49.3 bits(116), Expect:3e-08, 
+Method:Compositional matrix adjust., 
+Identities:32/86(37%), Positives:38/86(44%), Gaps:36/86(41%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            +V+Q LCGS LV+ LY VC  RGF Y P                                
+Sbjct  1    YVSQRLCGSQLVDTLYSVCRHRGF-YRPND------------------------------  29
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIV+QCCT+ICS  QL +YCN
+Sbjct  30   -----GIVDQCCTNICSRNQLMSYCN  50
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1; AltName: Full=Insulin-like growth factor I; Short=IGF-I; AltName: Full=Somatomedin; Flags: Precursor [Canis lupus familiaris]
+Sequence ID: P33712.2 Length: 153
+Range 1: 35 to 109
+
+Score:51.6 bits(122), Expect:3e-08, 
+Method:Compositional matrix adjust., 
+Identities:36/99(36%), Positives:48/99(48%), Gaps:24/99(24%)
+
+Query  11   LALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGG  70
+            LAL  L  P PA A   + LCG+ LV+AL  VCG+RGF++   T                
+Sbjct  35   LALCLLTFPSPATA-GPETLCGAELVDALQFVCGDRGFYFNKPT----------------  77
+
+Query  71   GPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+            G G+ S +         + GIV++CC   C L +LE YC
+Sbjct  78   GYGSSSRR-------APQTGIVDECCFRSCDLRRLEMYC  109
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1; AltName: Full=Insulin-like growth factor I; Short=IGF-I; AltName: Full=Somatomedin; Flags: Precursor [Coturnix japonica]
+Sequence ID: P51462.1 Length: 124
+Range 1: 16 to 80
+
+Score:51.2 bits(121), Expect:3e-08, 
+Method:Compositional matrix adjust., 
+Identities:31/88(35%), Positives:45/88(51%), Gaps:23/88(26%)
+
+Query  22   AAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLA  81
+            +AA   + LCG+ LV+AL  VCG+RGF+++  T                G G+ S +   
+Sbjct  16   SAAAGPETLCGAELVDALQFVCGDRGFYFSKPT----------------GYGSSSRR---  56
+
+Query  82   LEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                L  +GIV++CC   C L +LE YC
+Sbjct  57   ----LHHKGIVDECCFQSCDLRRLEMYC  80
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2; AltName: Full=Insulin-like growth factor II; Short=IGF-II; AltName: Full=Somatomedin-A; Contains: RecName: Full=Preptin; Flags: Precursor [Cavia porcellus]
+Sequence ID: Q08279.1 Length: 128
+Range 1: 3 to 84
+
+Score:50.4 bits(119), Expect:5e-08, 
+Method:Compositional matrix adjust., 
+Identities:34/109(31%), Positives:47/109(43%), Gaps:27/109(24%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            +++   +L LL  LA      AA   ++ LCG  LV+ L  VCG+RGF+++    R    
+Sbjct  3    ISMGKSMLVLLTFLAFASCCIAAYRPSETLCGGELVDTLQFVCGDRGFYFSRPASRV---  59
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                                    S + RGIVE+CC   C L  LE YC
+Sbjct  60   ------------------------SRRSRGIVEECCFRSCDLALLETYC  84
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1; AltName: Full=Insulin-like growth factor I; Short=IGF-I; AltName: Full=Somatomedin; Flags: Precursor [Gallus gallus]
+Sequence ID: P18254.1 Length: 153
+Range 1: 37 to 109
+
+Score:50.8 bits(120), Expect:6e-08, 
+Method:Compositional matrix adjust., 
+Identities:33/96(34%), Positives:47/96(48%), Gaps:23/96(23%)
+
+Query  14   LALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPG  73
+            L L     +AA   + LCG+ LV+AL  VCG+RGF+++  T                G G
+Sbjct  37   LCLLTLTSSAAAGPETLCGAELVDALQFVCGDRGFYFSKPT----------------GYG  80
+
+Query  74   AGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+            + S +       L  +GIV++CC   C L +LE YC
+Sbjct  81   SSSRR-------LHHKGIVDECCFQSCDLRRLEMYC  109
+
+
+
+
+>RecName: Full=Insulin; Contains: RecName: Full=Insulin B chain; Contains: RecName: Full=Insulin A chain [Proechimys guairae]
+Sequence ID: P01331.1 Length: 50
+Range 1: 1 to 50
+
+Score:48.1 bits(113), Expect:8e-08, 
+Method:Compositional matrix adjust., 
+Identities:32/86(37%), Positives:38/86(44%), Gaps:36/86(41%)
+
+Query  25   FVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEG  84
+            +V Q LCGS LV+ LY VC  RGF+      R +E                         
+Sbjct  1    YVGQRLCGSQLVDTLYSVCKHRGFY------RPSE-------------------------  29
+
+Query  85   SLQKRGIVEQCCTSICSLYQLENYCN  110
+                 GIV+QCCT+ICS  QL  YCN
+Sbjct  30   -----GIVDQCCTNICSRNQLLTYCN  50
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2; AltName: Full=Insulin-like growth factor II; Short=IGF-II; Flags: Precursor [Gallus gallus]
+Sequence ID: P33717.2 Length: 187
+Range 1: 20 to 84
+
+Score:50.8 bits(120), Expect:9e-08, 
+Method:Compositional matrix adjust., 
+Identities:30/91(33%), Positives:40/91(43%), Gaps:27/91(29%)
+
+Query  20   DPAAAF-VNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQ  78
+            D AAA+   + LCG  LV+ L  VCG+RGF+++                          +
+Sbjct  20   DSAAAYGTAETLCGGELVDTLQFVCGDRGFYFS--------------------------R  53
+
+Query  79   PLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+            P+        RGIVE+CC   C L  LE YC
+Sbjct  54   PVGRNNRRINRGIVEECCFRSCDLALLETYC  84
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2; AltName: Full=Erythrotropin; AltName: Full=Insulin-like growth factor II; Short=IGF-II; Contains: RecName: Full=Preptin; Flags: Precursor [Bos taurus]
+Sequence ID: P07456.4 Length: 179
+Range 1: 9 to 84
+
+Score:50.8 bits(120), Expect:1e-07, 
+Method:Compositional matrix adjust., 
+Identities:34/103(33%), Positives:46/103(44%), Gaps:27/103(26%)
+
+Query  7    LLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQV  66
+            +L LLA LA      AA   ++ LCG  LV+ L  VCG+RGF+++  + R          
+Sbjct  9    VLVLLAFLAFASCCYAAYRPSETLCGGELVDTLQFVCGDRGFYFSRPSSRI---------  59
+
+Query  67   ELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                              + + RGIVE+CC   C L  LE YC
+Sbjct  60   ------------------NRRSRGIVEECCFRSCDLALLETYC  84
+
+
+
+
+>RecName: Full=Insulin-like growth factor; Short=IGF; Flags: Precursor [Myxine glutinosa]
+Sequence ID: P22618.1 Length: 139
+Range 1: 40 to 102
+
+Score:49.7 bits(117), Expect:1e-07, 
+Method:Compositional matrix adjust., 
+Identities:31/83(37%), Positives:40/83(48%), Gaps:20/83(24%)
+
+Query  27   NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSL  86
+            ++ LCGS LV+ L  VC +RGFF+ P+                  P  G     A   S 
+Sbjct  40   SETLCGSELVDTLQFVCDDRGFFFVPQH---------------VPPRRG-----AHRRSR  79
+
+Query  87   QKRGIVEQCCTSICSLYQLENYC  109
+             ++GIVE+CC   CSL  LE YC
+Sbjct  80   ARKGIVEECCFKGCSLRLLEMYC  102
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2; AltName: Full=Insulin-like growth factor II; Short=IGF-II; AltName: Full=Somatomedin-A; AltName: Full=T3M-11-derived growth factor; Contains: RecName: Full=Insulin-like growth factor II Ala-25 Del; Contains: RecName: Full=Preptin; Flags: Precursor [Homo sapiens]
+Sequence ID: P01344.1 Length: 180
+Range 1: 9 to 84
+
+Score:49.7 bits(117), Expect:2e-07, 
+Method:Compositional matrix adjust., 
+Identities:35/103(34%), Positives:46/103(44%), Gaps:27/103(26%)
+
+Query  7    LLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQV  66
+            +L LL  LA      AA   ++ LCG  LV+ L  VCG+RGF+++    R A  +     
+Sbjct  9    MLVLLTFLAFASCCIAAYRPSETLCGGELVDTLQFVCGDRGFYFS----RPASRV-----  59
+
+Query  67   ELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                              S + RGIVE+CC   C L  LE YC
+Sbjct  60   ------------------SRRSRGIVEECCFRSCDLALLETYC  84
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2; AltName: Full=Erythrotropin; AltName: Full=Insulin-like growth factor II; Short=IGF-II; Flags: Precursor [Oncorhynchus mykiss]
+Sequence ID: Q02816.1 Length: 214
+Range 1: 29 to 110
+
+Score:49.7 bits(117), Expect:3e-07, 
+Method:Compositional matrix adjust., 
+Identities:35/109(32%), Positives:48/109(44%), Gaps:27/109(24%)
+
+Query  1    MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAED  60
+            M+   R+L +   L L+  + A+A   + LCG  LV+AL  VC +RGF+++  T R    
+Sbjct  29   MSSSNRVLVIALALTLYIVEVASA---ETLCGGELVDALQFVCEDRGFYFSRPTSRSNSR  85
+
+Query  61   LQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                                      Q RGIVE+CC   C L  LE YC
+Sbjct  86   RS------------------------QNRGIVEECCFRSCDLNLLEQYC  110
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1; AltName: Full=Insulin-like growth factor I; Short=IGF-I; AltName: Full=Somatomedin; Flags: Precursor [Oncorhynchus mykiss]
+Sequence ID: Q02815.1 Length: 176
+Range 1: 49 to 105
+
+Score:49.3 bits(116), Expect:3e-07, 
+Method:Compositional matrix adjust., 
+Identities:29/80(36%), Positives:38/80(47%), Gaps:23/80(28%)
+
+Query  30   LCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKR  89
+            LCG+ LV+ L  VCGERGF+++  T              G GP +              R
+Sbjct  49   LCGAELVDTLQFVCGERGFYFSKPT--------------GYGPSS---------RRSHNR  85
+
+Query  90   GIVEQCCTSICSLYQLENYC  109
+            GIV++CC   C L +LE YC
+Sbjct  86   GIVDECCFQSCELRRLEMYC  105
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2.L; AltName: Full=Insulin-like growth factor 2-B; AltName: Full=Insulin-like growth factor II-B; Short=IGF-II-B; Flags: Precursor [Xenopus laevis]
+Sequence ID: Q6INW9.2 Length: 217
+Range 1: 36 to 116
+
+Score:49.3 bits(116), Expect:4e-07, 
+Method:Compositional matrix adjust., 
+Identities:35/107(33%), Positives:46/107(42%), Gaps:28/107(26%)
+
+Query  5    MRLLPLLALLAL-WGPDPAAAFV-NQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQ  62
+            MR L LL++  L +  D A A+   + LCG  LV+ L  VCG+RGF+++    R      
+Sbjct  36   MRHLFLLSITFLVYTLDSAKAYRPTETLCGGELVDTLQFVCGDRGFYFSTNNGR------  89
+
+Query  63   VGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                                      RGIVE+CC   C L  LE YC
+Sbjct  90   --------------------SNRRSNRGIVEECCFRSCDLELLETYC  116
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1; AltName: Full=Insulin-like growth factor I; Short=IGF-I; AltName: Full=Somatomedin; Flags: Precursor [Suncus murinus]
+Sequence ID: Q28933.1 Length: 81
+Range 1: 7 to 65
+
+Score:47.0 bits(110), Expect:4e-07, 
+Method:Compositional matrix adjust., 
+Identities:28/82(34%), Positives:40/82(48%), Gaps:23/82(28%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            + LCG+ LV+AL  VCG+RGF++   T                G G+ S +         
+Sbjct  7    ETLCGAELVDALQFVCGDRGFYFNKPT----------------GYGSSSRR-------AP  43
+
+Query  88   KRGIVEQCCTSICSLYQLENYC  109
+            + GIV++CC   C L +LE YC
+Sbjct  44   QTGIVDECCFRSCDLRRLEMYC  65
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1; AltName: Full=Insulin-like growth factor I; Short=IGF-I; AltName: Full=Somatomedin; Flags: Precursor [Oncorhynchus kisutch]
+Sequence ID: P17085.2 Length: 188
+Range 1: 49 to 105
+
+Score:48.9 bits(115), Expect:5e-07, 
+Method:Compositional matrix adjust., 
+Identities:29/80(36%), Positives:38/80(47%), Gaps:23/80(28%)
+
+Query  30   LCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKR  89
+            LCG+ LV+ L  VCGERGF+++  T              G GP +              R
+Sbjct  49   LCGAELVDTLQFVCGERGFYFSKPT--------------GYGPSS---------RRSHNR  85
+
+Query  90   GIVEQCCTSICSLYQLENYC  109
+            GIV++CC   C L +LE YC
+Sbjct  86   GIVDECCFQSCELRRLEMYC  105
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2.S; AltName: Full=Insulin-like growth factor 2-A; Short=xIGF-2; AltName: Full=Insulin-like growth factor II-A; Short=IGF-II-A; Flags: Precursor [Xenopus laevis]
+Sequence ID: Q90WW4.1 Length: 217
+Range 1: 36 to 116
+
+Score:49.3 bits(116), Expect:5e-07, 
+Method:Compositional matrix adjust., 
+Identities:35/107(33%), Positives:48/107(44%), Gaps:28/107(26%)
+
+Query  5    MRLLPLLALLAL-WGPDPAAAF-VNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQ  62
+            MR L LL++  L +  D A A+   + LCG  LV+ L  VCG+RGF+++           
+Sbjct  36   MRHLFLLSITFLVYTLDSAKAYRATETLCGGELVDTLQFVCGDRGFYFS-----------  84
+
+Query  63   VGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                      G  + +P         RGIV+ CC   C L  LE YC
+Sbjct  85   -------TNNGRSNRRP--------NRGIVDVCCFKSCDLELLETYC  116
+
+
+
+
+>RecName: Full=Insulin-like growth factor 2; AltName: Full=Insulin-like growth factor II; Short=IGF-II; AltName: Full=Somatomedin-A; Contains: RecName: Full=Preptin; Flags: Precursor [Equus caballus]
+Sequence ID: P51459.2 Length: 181
+Range 1: 9 to 84
+
+Score:48.1 bits(113), Expect:9e-07, 
+Method:Compositional matrix adjust., 
+Identities:34/103(33%), Positives:45/103(43%), Gaps:27/103(26%)
+
+Query  7    LLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQV  66
+            LL L   LA      AA   ++ LCG  LV+ L  VCG+RGF+++    R A  +     
+Sbjct  9    LLMLFTFLAFASCCIAAYRPSETLCGGELVDTLQFVCGDRGFYFS----RPASRI-----  59
+
+Query  67   ELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYC  109
+                              + + RGIVE+CC   C L  LE YC
+Sbjct  60   ------------------NRRSRGIVEECCFRSCDLALLETYC  84
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1; AltName: Full=Insulin-like growth factor I; Short=IGF-I; AltName: Full=Somatomedin; Flags: Precursor [Oryctolagus cuniculus]
+Sequence ID: Q95222.3 Length: 143
+Range 1: 35 to 93
+
+Score:47.4 bits(111), Expect:1e-06, 
+Method:Compositional matrix adjust., 
+Identities:29/82(35%), Positives:39/82(47%), Gaps:23/82(28%)
+
+Query  28   QHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQ  87
+            + LCG+ LV+AL  VCG+RGF++   T                  G GS    A +    
+Sbjct  35   ETLCGAELVDALQFVCGDRGFYFNKPT------------------GYGSSSRRAPQT---  73
+
+Query  88   KRGIVEQCCTSICSLYQLENYC  109
+              GIV++CC   C L +LE YC
+Sbjct  74   --GIVDECCFRSCDLRRLEMYC  93
+
+
+
+
+>RecName: Full=Insulin-like growth factor 1, juvenile form; AltName: Full=Insulin-like growth factor I, juvenile form; Flags: Precursor [Cyprinus carpio]
+Sequence ID: Q90326.1 Length: 161
+Range 1: 49 to 105
+
+Score:47.8 bits(112), Expect:1e-06, 
+Method:Compositional matrix adjust., 
+Identities:28/80(35%), Positives:38/80(47%), Gaps:23/80(28%)
+
+Query  30   LCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKR  89
+            LCG+ LV+ L  VCG+RGF+++  T              G GP +              R
+Sbjct  49   LCGAELVDTLQFVCGDRGFYFSKPT--------------GYGPSS---------RRSHNR  85
+
+Query  90   GIVEQCCTSICSLYQLENYC  109
+            GIV++CC   C L +LE YC
+Sbjct  86   GIVDECCFQSCELRRLEMYC  105
+
+
+
+
+
+
+
+		
+
+
